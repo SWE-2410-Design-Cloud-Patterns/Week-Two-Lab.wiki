@@ -1,12 +1,54 @@
 
 ## The First Three Steps
 - [x] Fix any issues noted by your instructor in the previous lab's submission
-- [ ] Create an interface or abstract class for ```MoveBehavior```. It must have ```isValidOrdinaryMove``` and ```getCapturedPiece``` methods
+- [x] Create an interface or abstract class for ```MoveBehavior```. It must have ```isValidOrdinaryMove``` and ```getCapturedPiece``` methods
 in it
-- [ ] Create classes derived from ```MoveBehavior```. These will reflect the different ways to move pieces. You will implement the behaviors 
+- [x] Create classes derived from ```MoveBehavior```. These will reflect the different ways to move pieces. You will implement the behaviors 
 below; write skeleton classes for now
 
 ### Solution to First Three Steps
+The following solutions are listed below here for the steps that are listed above:
+
+1. Fix any issues noted by your instructor in the previous lab's submission
+The reviews have been made and the changes have been corrected
+
+2. Create an interface or abstract class for ```MoveBehavior```. It must have ```isValidOrdinaryMove``` and ```getCapturedPiece``` methods
+   in it
+```
+public interface PieceBehaviorStrategy {
+
+    /**
+     * Find the piece that would be captured by moving this piece to a given square.
+     * The piece is not actually captured when calling this method.
+     * It is simply identified by calling this method.
+     *
+     * @param square The square to which a move will be mode
+     * @return null if the move cannot be made.
+     *      Otherwise, return the piece that would be removed by moving to that square.
+     * @throws IllegalStateException IllegalStateException
+     */
+    Piece getCapturedPiece(Square square);
+
+    /**
+     * Method for checking if a move is made correctly
+     * @param square The square to which this piece will move
+     * @return true if this piece can move to that square
+     * @throws IllegalStateException IllegalStateException
+     */
+    boolean isValidOrdinaryMove(Square square);
+
+}
+
+```
+
+3. Create classes derived from ```MoveBehavior```. These will reflect the different ways to move pieces. You will implement the behaviors
+   below; write skeleton classes for now
+```
+BlackPieceBehavior()
+RedPieceBehavior()
+KingPieceBehavior()
+```
+
 
 
 
