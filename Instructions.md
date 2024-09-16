@@ -1,6 +1,6 @@
 
 ## The First Three Steps
-- [*] Fix any issues noted by your instructor in the previous lab's submission
+- [x] Fix any issues noted by your instructor in the previous lab's submission
 - [ ] Create an interface or abstract class for ```MoveBehavior```. It must have ```isValidOrdinaryMove``` and ```getCapturedPiece``` methods
 in it
 - [ ] Create classes derived from ```MoveBehavior```. These will reflect the different ways to move pieces. You will implement the behaviors 
